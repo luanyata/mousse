@@ -166,7 +166,7 @@ bun install
 bun scripts/connect.ts <user-id>   # gera os links OAuth no terminal para Gmail e Google Agenda (padrão: default-user)
 bun run dev
 ```
-Para conectar outras ferramentas além de Gmail e Google Agenda, basta explorar os toolkits disponíveis em [composio.dev](https://composio.dev) e adicioná-los em `config.toolkits`. Consulte [`backend/README.md`](backend/README.md) para detalhes das variáveis de ambiente, contrato da API e deploy no **Cloud Run**.
+Para conectar outras ferramentas além de Gmail e Google Agenda, basta explorar os toolkits disponíveis em [composio.dev](https://composio.dev) e adicioná-los em `COMPOSIO_TOOLKITS` no `.env`. Consulte [`backend/README.md`](backend/README.md) para detalhes das variáveis de ambiente, contrato da API e deploy no **Cloud Run**.
 
 ### 2. Apple Watch App
 1. Abra `mousse.xcodeproj` no Xcode.
