@@ -1,0 +1,36 @@
+# macOS & Xcode
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.local.xcconfig
+**/MousseLocalConfig.plist
+
+# Backend (Bun / TypeScript)
+backend/node_modules/
+backend/dist/
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Chaves, certificados e logs
+*.pem
+*.p12
+*.mobileprovision
+*.key
+*.crt
+*.log
+service-account*.json
+*credentials*.json

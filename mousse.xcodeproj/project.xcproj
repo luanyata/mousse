@@ -11,6 +11,7 @@
     ],
   },
   "files": [
+    { "path": "mousse-Watch-App-Info.plist" },
     { "kind": "folder", "path": "mousse Watch App", "target-membership": [ "mousse Watch App" ] },
     {
       "kind": "group",
@@ -72,7 +73,9 @@
         "DEVELOPMENT_TEAM": "24RPXSJ5X6",
         "ENABLE_PREVIEWS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "mousse-Watch-App-Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "mousse",
+        "INFOPLIST_KEY_NSMicrophoneUsageDescription": "O Mousse usa o microfone para ouvir o que você pede.",
         "INFOPLIST_KEY_UISupportedInterfaceOrientations": "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown",
         "INFOPLIST_KEY_WKWatchOnly": "YES",
         "LD_RUNPATH_SEARCH_PATHS": [

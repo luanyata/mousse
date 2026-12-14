@@ -1,0 +1,21 @@
+{
+  "name": "mousse-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "dependencies": {
+    "@composio/core": "latest",
+    "@composio/google-adk": "latest",
+    "@google/adk": "latest",
+    "@google/genai": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.0"
+  }
+}
